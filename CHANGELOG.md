@@ -5,3 +5,4 @@
 - 2023-12-27: add initial project scaffold
 - 2023-12-29: add whitelist merkle verification
 - 2023-12-30: add security notes
+- 2024-01-02: tweak gas limits in config
