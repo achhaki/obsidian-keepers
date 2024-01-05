@@ -7,3 +7,4 @@
 - 2023-12-30: add security notes
 - 2024-01-02: tweak gas limits in config
 - 2024-01-02: add .env.example
+- 2024-01-05: fix nonce handling in mint
