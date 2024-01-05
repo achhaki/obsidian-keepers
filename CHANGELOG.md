@@ -8,3 +8,4 @@
 - 2024-01-02: tweak gas limits in config
 - 2024-01-02: add .env.example
 - 2024-01-05: fix nonce handling in mint
+- 2024-01-05: optimize tokenURI loop
