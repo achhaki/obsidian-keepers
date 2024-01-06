@@ -9,3 +9,4 @@
 - 2024-01-02: add .env.example
 - 2024-01-05: fix nonce handling in mint
 - 2024-01-05: optimize tokenURI loop
+- 2024-01-06: add frontend skeleton
