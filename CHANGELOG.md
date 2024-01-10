@@ -10,3 +10,4 @@
 - 2024-01-05: fix nonce handling in mint
 - 2024-01-05: optimize tokenURI loop
 - 2024-01-06: add frontend skeleton
+- 2024-01-10: update README with setup instructions
